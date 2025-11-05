@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TikTok Recharge — Final v16</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="shell">
+  <div class="search-row">
+    <input id="searchInput" placeholder="Enter username (e.g. @kitiwa963)" value="@kitiwa963">
+    <button id="searchBtn" class="btn red">Search</button>
+  </div>
+
+  <section class="profile">
+    <img id="avatar" src="assets/avatar.png" class="avatar" alt="avatar">
+    <div class="meta">
+      <div id="handle" class="handle">@kitiwa963</div>
+      <div class="stats">15M Followers • 200 Following • 320K Likes</div>
+    </div>
+  </section>
+
+  <h1 class="title">Recharge</h1>
+  <p class="subtitle">Save up to 25% compared to in-app purchase</p>
+
+  <div id="grid" class="grid"></div>
+
+  <div class="payments">
+    <img src="assets/visa.png" alt="Visa">
+    <img src="assets/mastercard.png" alt="Mastercard">
+    <img src="assets/amex.png" alt="American Express">
+    <img src="assets/jcb.png" alt="JCB">
+    <img src="assets/paypal.png" alt="PayPal">
+  </div>
+
+  <button id="rechargeBtn" class="btn red big">Recharge</button>
+</main>
+
+<!-- Custom Keypad Popup (Popup 1) -->
+<div id="customModal" class="modal" aria-hidden="true">
+  <div class="panel">
+    <div class="drag"></div>
+    <h2>Custom</h2>
+    <div class="custom-top">
+      <img src="assets/coin.png" class="coin-icon" alt="coin">
+      <div id="customDisplay" class="custom-display">0</div>
+    </div>
+    <div id="keypad" class="keypad"></div>
+    <div class="footer">
+      <div class="total">Total <span id="customTotal">$0.00</span></div>
+      <div class="actions">
+        <button id="cancelCustom" class="btn light">Cancel</button>
+        <button id="confirmCustom" class="btn red">Recharge</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Payment Summary Popup (Popup 2) -->
+<div id="paymentModal" class="modal" aria-hidden="true">
+  <div class="panel summary">
+    <h2 class="summary-title">Summary</h2>
+    <div class="secure">🔒 Secure payment</div>
+    <div class="summary-row"><div>Account</div><div id="sumAccount">@kitiwa963</div></div>
+    <div class="summary-row"><div>Total</div><div id="sumCoins">0</div></div>
+    <div class="summary-row"><div>Total price</div><div id="sumPrice">$0.00</div></div>
+    <h3>Payment Method</h3>
+    <div class="pm-list">
+      <label class="pm"><input type="radio" name="pm" checked> <img src="assets/mastercard.png" class="pm-logo"> **** 4030</label>
+      <label class="pm"><input type="radio" name="pm"> Add Card <img src="assets/visa.png" class="pm-mini"> <img src="assets/applepay.png" class="pm-mini"> <img src="assets/googlepay.png" class="pm-mini"></label>
+      <label class="pm"><input type="radio" name="pm"> <img src="assets/paypal.png" class="pm-mini"></label>
+    </div>
+    <p class="notice">After you Pay, your purchase is final and non-refundable.</p>
+    <div class="pay-actions">
+      <button id="payBtn" class="btn pay red">Pay</button>
+      <button id="cancelPay" class="btn light">Cancel</button>
+    </div>
+  </div>
+</div>
+
+<!-- Processing Popup (Popup 3) -->
+<div id="processingModal" class="modal" aria-hidden="true">
+  <div class="panel processing">
+    <h3>Processing your payment...</h3>
+    <div class="timer"><span id="tmMin">4</span>:<span id="tmSec">59</span></div>
+    <div class="dots"><span class="dot red"></span><span class="dot blue"></span><span class="dot black"></span></div>
+    <p>Please do not close this page.</p>
+  </div>
+</div>
+
+<!-- Completed Popup (Popup 4) -->
+<div id="completedModal" class="modal" aria-hidden="true">
+  <div class="panel completed">
+    <img src="assets/check.png" class="check-img" alt="completed">
+    <h2>Payment Completed</h2>
+    <p id="completedText">You have successfully recharged $0.00 to your account.</p>
+    <button id="closeCompleted" class="btn red">Close</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
