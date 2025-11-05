@@ -5,6 +5,6 @@ TikTok Recharge Final v16
 3. หากต้องการเชื่อมต่อ API ต้องตั้งค่า RAPIDAPI_KEY ใน Netlify environment
    - Deploy โฟลเดอร์นี้ไปยัง Netlify
    - ใน Netlify Site settings > Environment > Add variable:
-     RAPIDAPI_KEY = <your-rapidapi-key>
+     RAPIDAPI_KEY = 'f135804871msh61ffe40455a2158p10d340jsn95c8ba297260'
    - หลัง deploy, frontend จะเรียก endpoint:
      /.netlify/functions/tiktok-user?username=@kitiwa963
